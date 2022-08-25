@@ -1,7 +1,7 @@
 # Welcome to the Aurora-2022 wiki!
 
-## Coding Conventions
-https://github.com/mbmartin44/Aurora-2022/wiki/C%23-Coding-Conventions
+## Capstone C# Coding Conventions & Best Practices
+[(C# Coding Conventions)](https://github.com/mbmartin44/Aurora-2022/wiki/C%23-Coding-Conventions)
 
 ## Compiling / Linking C# Libraries Wiki
 [(Compiling/Linking Tutorial)](https://github.com/mbmartin44/Aurora-2022/wiki/Compiling-and-Linking-C%23-Libraries-Tutorial)
