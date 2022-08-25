@@ -1,6 +1,6 @@
 When linking a C#/.NET MSVC project against a static (.lib) or dynamic (.dll) library, several methods exist depending on your situation. 
-
-If have the library in the form of a vcxproj, then your work is essentially done! 
+________________________________________________________________________________________________________________________________________________________
+# If have the library in the form of a vcxproj, then your work is essentially done! 
 
  - Right click on your solution in the menu on the right hand side
  - Click 'add existing item'
