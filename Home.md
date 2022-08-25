@@ -9,8 +9,8 @@ https://github.com/mbmartin44/Aurora-2022/wiki/Compiling-and-Linking-C%23-Librar
 ## DSP / Seizure Detection Wiki
 (Nothing yet)
 
-## Git/Version Control Workflow
-[(Nothing yet)](https://github.com/mbmartin44/Aurora-2022/wiki/Git-Version-Control---Best-Practices)
+## Git/Version Control Workflow Tutorial
+[(Git/Version Control)](https://github.com/mbmartin44/Aurora-2022/wiki/Git-Version-Control---Best-Practices)
 
 ## Networking
 (Nothing yet)
