@@ -13,7 +13,7 @@
 [(Git/Version Control)](https://github.com/mbmartin44/Aurora-2022/wiki/Git-Version-Control---Best-Practices)
 
 ## Networking
-(Nothing yet)
+[(Android Networking Notes](https://github.com/mbmartin44/Aurora-2022/wiki/Application-Networking-Wiki)
 
 ## Testing & Verification
 https://github.com/mbmartin44/Aurora-2022/wiki/Matlab-Verification-&-Validation-Notes
