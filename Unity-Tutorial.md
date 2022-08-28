@@ -5,7 +5,11 @@ Step 1: Download unity Hub https://unity.com/download
 
 Step 2: Download the correct version of Unity 2019.4.22f1 https://unity3d.com/get-unity/download/archive
 
-Step 3: Go to Unity Hub. Click open project in the upper right-hand corner and choose the "app" folder that is on the GitHub.
+Step 3: Go to Unity Hub. Click open project in the upper right-hand corner and choose the "app" folder that is on the GitHub. When it is pulled in, make sure the editor version is correct.
+
+<img width="544" alt="Step2" src="https://user-images.githubusercontent.com/100623552/187075219-d5ca3700-ca01-4833-b3b1-c1d12e0f6cef.PNG">
+
+
 
 Step 4: Go to File and under build settings. If it is not currently on Android, change to Android
 
