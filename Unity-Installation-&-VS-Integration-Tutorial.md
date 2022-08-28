@@ -1,6 +1,3 @@
-Please put any useful information about unity here. You can also Capstone 2022
-Opening and Building Project in Unity
-
 Step 1: Download unity Hub https://unity.com/download
 
 Step 2: Download the correct version of Unity 2019.4.22f1 https://unity3d.com/get-unity/download/archive
