@@ -1,1 +1,0 @@
-# This will be the informational page about the signal processing & seizure detection algorithms.
