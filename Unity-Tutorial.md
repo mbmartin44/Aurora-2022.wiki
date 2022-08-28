@@ -8,16 +8,17 @@ Step 2: Download the correct version of Unity 2019.4.22f1 https://unity3d.com/ge
 Step 3: Go to Unity Hub. Click open project in the upper right-hand corner and choose the "app" folder that is on the GitHub.
 
 Step 4: Go to File and under build settings. If it is not currently on Android, change to Android
+
 <img width="644" alt="Step4" src="https://user-images.githubusercontent.com/100623552/187074373-a05db6fa-9ae4-4148-8ece-1c497912ba4e.PNG">
 
 Step 5: To test click Build. The .apk file that you saved will need to be manually transferred to the Android phone.
 
 Connecting Visual Studio 2019 with Unity https://docs.microsoft.com/en-us/visualstudio/gamedev/unity/get-started/getting-started-with-visual-studio-tools-for-unity?pivots=windows
 
-Step 1: In unity, open select Edit and then the preferences tab. Under external tools, select Visual studio 2019 as the external script editor
+Step 1: In unity, open select Edit and then the preferences tab. Under external tools, select Visual studio 2019 as the external script editor.
 
 <img width="542" alt="Step5" src="https://user-images.githubusercontent.com/100623552/187074672-17fc91a8-887a-41b5-9acd-36e2095c9a9f.PNG">
-r.
+
 
 Step 2: Open the visual studio installer. Under the workloads tab, check the box for game development with unity.
 
