@@ -1,4 +1,10 @@
-# Links to useful repositories for Digital signal processing 
+# DSP/Seizure Detection Homepage
 
-### * [Brainflow Repository Link](https://github.com/brainflow-dev/brainflow)
-A useful library for digital signal processing, signal manipulation, and UI design. 
+## DSP External Libraries
+* [Brainflow](https://github.com/brainflow-dev/brainflow) - A useful library for digital signal processing, signal manipulation, and UI design. 
+
+## Seizure Detection External Libraries
+*
+
+## Research Publications
+*
