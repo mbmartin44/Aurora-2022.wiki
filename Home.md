@@ -1,7 +1,7 @@
 # Welcome to the Aurora-2022 wiki!
 
 ## Subsystem Project Pages
-* [(DSP & Seizure Detection Homepage)](https://github.com/mbmartin44/Aurora-2022/wiki/DSP--Seizure-Detection-Homepage)
+* [DSP & Seizure Detection Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/DSP--Seizure-Detection-Homepage)
  
 * [Networking Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Networking-Project-Homepage)
 
