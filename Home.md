@@ -5,15 +5,13 @@
 
 ## DSP / Seizure Detection Wiki
 [(DSP / Seizure Detection Notes)](https://github.com/mbmartin44/Aurora-2022/wiki/DSP---Seizure-Detection-Wiki)
-
-## Networking
-[(Android Networking Notes](https://github.com/mbmartin44/Aurora-2022/wiki/Application-Networking-Wiki)
+ 
+### [Networking Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Networking-Project-Homepage)
 
 ## Testing & Verification
 https://github.com/mbmartin44/Aurora-2022/wiki/Matlab-Verification-&-Validation-Notes
 
-## User Interface / Mobile App Development 
-https://github.com/mbmartin44/Aurora-2022/wiki/Unity-Tutorial
+### * [Application/UI Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Application-UI-Development-Homepage)
 
 ## Project Management (git, coding practices, etc.)
 
