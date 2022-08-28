@@ -15,6 +15,7 @@ Step 5: To test click Build. The .apk file that you saved will need to be manual
 Connecting Visual Studio 2019 with Unity https://docs.microsoft.com/en-us/visualstudio/gamedev/unity/get-started/getting-started-with-visual-studio-tools-for-unity?pivots=windows
 
 Step 1: In unity, open select Edit and then the preferences tab. Under external tools, select Visual studio 2019 as the external script editor
+
 <img width="542" alt="Step5" src="https://user-images.githubusercontent.com/100623552/187074672-17fc91a8-887a-41b5-9acd-36e2095c9a9f.PNG">
 r.
 
