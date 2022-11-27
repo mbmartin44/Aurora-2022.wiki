@@ -1,6 +1,8 @@
-### Requirements for this tutorial:
+## Requirements for this tutorial:
 * Visual Studio 2019 (Community/Professional)
 * Windows OS
+
+## Instructions
 
 Step 1: Download unity Hub https://unity.com/download
 
