@@ -1,3 +1,7 @@
+### Requirements for this tutorial:
+* Visual Studio 2019 (Community/Professional)
+* Windows OS
+
 Step 1: Download unity Hub https://unity.com/download
 
 Step 2: Download the correct version of Unity 2019.4.22f1 https://unity3d.com/get-unity/download/archive
