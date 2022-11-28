@@ -31,3 +31,7 @@ Step 2: Open the visual studio installer. Under the workloads tab, check the box
 
 Step 3: Open the unity project again, under assets click open c# project. This will open the project in visual studio.
 
+Step 4: Once the project is open in visual studio, right click on solution and click build all. This will attach the necessary dependencies to the unity project. (L1D2, EmailClientLib).
+
+![image](https://user-images.githubusercontent.com/100623552/204167258-df57197d-e904-40c0-8008-df1b90e30905.png)
+
