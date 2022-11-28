@@ -30,4 +30,4 @@ Step 1: In unity, open select Edit and then the preferences tab. Under external 
 Step 2: Open the visual studio installer. Under the workloads tab, check the box for game development with unity.
 
 Step 3: Open the unity project again, under assets click open c# project. This will open the project in visual studio.
-drag or drop files such as pdfs.
+
