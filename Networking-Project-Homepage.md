@@ -55,3 +55,13 @@ RunAndroidUiThread is an intermediate function that locks onto the currently run
 void SendProcess()		[Lines 52 – 70]
 
 SendProcess is the primary function that sends out an SMS message. It first gets the context from the running Unity Player then retrieves the phone number specified by the temporary contact. The message to be sent is also defined here. It then proceeds to create an AndroidJavaClass of the SMS Manager class utilized by the Android OS. It then creates an object of this class then calls the function sendTextMessage utilized by the Android SMS Manager and passes the body along with the destination number to send a message.
+
+## NetOut.cs
+NetOut is the primary interface class for sending emails and SMS messages using a defined list of ContactsPackages.
+
+_**Functions**_
+
+static async void SignalWatch(List<ContactsPackage> people, bool detect)
+
+SignalWatch is the primary function used to send out emails and SMS messages. This function is an async function that will launch a separate thread from the main thread to help optimization and performance. The function takes a list of ContactsPackage and a boolean. If the boolean is true then the function will automatically iterate through the list of contacts and send emails and/or messages to the respective parties.
+[All other SignalWatch functions are overloaded to account for different variables. Mainly that being the use of an attachment or not and the input of a list of ContactsPackages]
