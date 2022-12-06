@@ -22,3 +22,7 @@ Line 41 reports the largest lyapunov exponent over all of the data, as if it was
 ### Lines 43-52: 
 
 These lines of code are for reference as to how the LLE was plotted and a way on how to insert a bar to help clearly indicate the duration of seizure contained within the processed data. 
+
+### Database:
+
+https://physionet.org/content/chbmit/1.0.0/
