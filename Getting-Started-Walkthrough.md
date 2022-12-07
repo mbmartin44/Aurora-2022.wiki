@@ -44,10 +44,8 @@ _This will cause an executable called "UnityHubSetup.exe" to be downloaded to yo
 
 ![image](https://user-images.githubusercontent.com/72426318/206298556-edf2c062-e274-475e-aa3d-4856a106f8d8.png)
 
-
 3.      Run this executable and choose the default installation path for most reliable results.
 4.      Once you have installed Unity Hub, open the application to verify that it was correctly installed with no problems.
-
 
 ## **Step 1:** _Downloading & Installing Unity 2019.4.22f1_
 
@@ -85,8 +83,7 @@ At this point, if you've been following along with the tutorial then you should 
 
 **NOTE:** _You may wish to install windows build support if you also intend to develop a desktop application._
 
-
-*      Before moving on to step 2, verify that the download and installation were successful by opening doing the following.
+*        Before moving on to step 2, verify that the download and installation were successful by opening doing the following.
 
 `1       Open the Unity 2019.4.22f1 application.`            
 `2       Go to the "Preferences" menu by selecting the options shown below:`
@@ -97,10 +94,44 @@ At this point, if you've been following along with the tutorial then you should 
 
 ![image](https://user-images.githubusercontent.com/72426318/206310879-27b8d11b-7175-4057-b510-5a5e98feebc3.png)
 
-
 ## **Step 2:** _Setting Up Visual Studio 2019_
 
+_If you already owned VS2019 Community Edition, or you correctly followed the instructions above to install VS2019 as a module of your Unity editor installation, then you can skip the next few steps._
 
+### **Downloading & Installing VS2019 Community Edition (Individually)**
+
+_To download & install VS2019 individually (not through Unity Hub), perform the following steps:_
+
+1. [Download the Visual Studio Installer](https://learn.microsoft.com/en-us/visualstudio/install/install-visual-studio), or open it if already installed.
+       
+2. Select **Install**, or **Modify** if Visual Studio is already installed.
+
+3. Select the **Workloads** tab, then select the Game development with Unity workload.
+
+4. If Unity isn't already installed, select Unity Hub under Optional.
+
+![image](https://user-images.githubusercontent.com/72426318/206318625-b9262fd7-d7f8-48c6-b274-8df910f548f9.png)
+
+_When Visual Studio completes the installation process, you're ready to set up Unity._
+
+### Configure Unity to use Visual Studio
+
+_By default, Unity should already be configured to use Visual Studio or Visual Studio for Mac as a script editor. You can confirm this option or change the external script editor to a specific version of Visual Studio from the Unity Editor_
+
+1. In the Unity Editor, select the **Edit** > **Preferences** menu.
+
+2. On the left, select the **External Tools** tab.
+
+![image](https://user-images.githubusercontent.com/72426318/206319341-6359730a-0f8f-4bd9-a096-42f983800113.png)
+
+### _If Your VS2019 Installation isn't Available as Option_
+
+_It's possible to select other versions of Visual Studio that are unlisted and installed in a custom directory._
+
+1. Select **Browse**... from the dropdown list.
+2. Navigate to the `Common7/IDE` directory inside your Visual Studio installation directory and select `devenv.exe`. Then select **Open**.
+3. Since we are using Unity 2019, confirm that **Editor Attaching** is selected.
+4. Close the **Preferences **dialog to complete the configuration process.
 
 ## **Step 3:** _Setting up the Aurora 2022 Unity Project_
 _Assuming that all of the previous instructed were followed, you should now be ready to open Aurora 2022 in Unity 2019.4.22f1 for the first time!_
@@ -143,7 +174,7 @@ _If you fail to correctly select the UnityProject folder, you will undoubtedly r
 ![image](https://user-images.githubusercontent.com/72426318/206309912-45e0435e-cc42-4106-b264-80da0555650a.png)
 
 
-# Trouble Shooting Problems Encountered in Unity 2019.4.22f1 
+# Trouble Shooting Problems Encountered in Unity 2019.4.22f1
 
 ## Missing Key (Needed by Gradle During Build)
 ### ``Problem Description``
