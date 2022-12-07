@@ -5,6 +5,8 @@ _Setting up a proper environment for Unity/Android development can be tricky._
 * _If you intend to work with our repository, make certain to follow these instructions carefully._
 * _Otherwise, Unity can produce an endless slew of errors & problems that may have no simple solution._
 
+*_For suggestions regarding this walkthrough or general comments/feedback, feel free to contact me at mbmartin44@tntech.edu.
+
 ## Prequisites
 
 Before we begin, let's get the prerequisites out of the way:
