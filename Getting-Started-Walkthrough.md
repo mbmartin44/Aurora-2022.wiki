@@ -95,5 +95,6 @@ _Assuming that all of the previous instructed were followed, you should now be r
 
  1.     In Unity Hub, select the "Projects" tab on the left, and then "Open" at the top right, as shown below:
 ![image](https://user-images.githubusercontent.com/72426318/206300488-a8aad93e-32a6-43cb-8e68-00ed04a43395.png)
+![image](https://user-images.githubusercontent.com/72426318/206301639-48bdd38d-5e83-48f7-8fc3-be666c864d32.png)
 
 
