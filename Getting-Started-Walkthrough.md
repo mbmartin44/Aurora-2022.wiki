@@ -168,13 +168,13 @@ To generate this custom key,
 
 3.      Fill out the required information. This includes password & confirm-password, and an alias.       
 
-![image](https://user-images.githubusercontent.com/72426318/206316681-c60e211e-f2b6-4bea-90a1-1601bae672d8.png)
+<img width="323" alt="image" src="https://user-images.githubusercontent.com/72426318/206317441-faf0a983-dc09-413f-ba1f-94062ce0c7d2.png">
 
 4.      Press the "Add Key" button shown at the bottom right of the image above.
 
-This issue should now be resolved. You can attempt a new build targeting Android at this point. 
+**This issue should now be resolved. You can now attempt a new build targeting Android.** 
 
-If the issue is not resolved, you can request support in solving the problem by emailing the author at: mbmartin44@tntech.edu
+**If the issue is not resolved, you can request support in solving the problem by emailing the author at: mbmartin44@tntech.edu**
 
 
 
