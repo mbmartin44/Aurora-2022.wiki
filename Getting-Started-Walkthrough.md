@@ -143,17 +143,18 @@ _If you fail to correctly select the UnityProject folder, you will undoubtedly r
 ![image](https://user-images.githubusercontent.com/72426318/206309912-45e0435e-cc42-4106-b264-80da0555650a.png)
 
 
-## Trouble Shooting for Known Unity Editor Issues
+# Trouble Shooting Problems Encountered in Unity 2019.4.22f1 
 
-### Known Problem 1
-
-It has been discovered that due to an unknown cause, it possible to receive an error when the build process reaches the Gradle phase of the build. 
+## Missing Key (Needed by Gradle During Build)
+### ``Problem Description``
+> It has been discovered that due to an unknown cause, it possible to receive an error when the build process reaches the Gradle phase of the build. 
 
 > This could potentially be due to a file corruption during installation, or it could be a problem with 
   the permissions of your computer's file system. 
 
-SOLUTION: 
-To solve this, we found that you need only provide a custom key to Unity's KeyStore manger, which can be generated inside of Unity. 
+### ``Best Known Solution:``
+
+_To solve this, we found that you need only provide a custom key to Unity's KeyStore manger, which can be generated inside of Unity._
 
 To generate this custom key, select "Project Settings", and then expand the "Publishing Settings" sub-menu, and click the "Keystore Manager" button.
 
