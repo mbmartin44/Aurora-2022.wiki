@@ -62,5 +62,11 @@ At this point, if you've been following along with the tutorial then you should 
        * Android 
        * ... 
 
+INSTALLATION TUTORIAL NOT YET FINISHED
 
-TUTORIAL NOT YET FINISHED
+## The Next Steps
+
+_Assuming you've successfully followed along with this tutorial, you should be officially ready to open Unity for the first time!_
+
+ 
+
