@@ -48,15 +48,11 @@ _This will cause an executable called "UnityHubSetup.exe" to be downloaded to yo
 3.      Run this executable and choose the default installation path for most reliable results.
 4.      Once you have installed Unity Hub, open the application to verify that it was correctly installed with no problems.
 
-**>>>> At this point, you should be ready to move to step 1!**
-
 
 ## **Step 1:** _Downloading & Installing Unity 2019.4.22f1_
 
 _To install Unity, please follow this download link to the Unity download archives, and then perform the subsequent steps shown below._
 * _[Unity Downloadable Archives](https://unity.com/releases/editor/archive)_
-
-### Steps:
 
 1.     First, select the Unity 2019.X tab as shown below:
 ![image](https://user-images.githubusercontent.com/72426318/206051121-2e32ef16-bcd6-4c9f-a75c-8951e282b9cf.png)
@@ -68,33 +64,100 @@ At this point, if you've been following along with the tutorial then you should 
 
 3.     Select the "Unity Hub" box highlighted in blue. 
        Selecting this option will cause the Unity download and installation steps to be performed by the Unity Hub application.
-       * NOTE: Utilizing Unity Hub for installation greatly simplifies the process as compared to performing the steps manually. 
+`* NOTE: Utilizing Unity Hub for installation greatly simplifies the process as compared to performing the steps manually. `
 
 ![image](https://user-images.githubusercontent.com/72426318/206292825-bce4a99c-22ab-4f65-8651-82a637feb276.png)
 
 4.     Once you have made this selection, the Unity Hub application should automatically open and provide installation options.
        At this point, it is crucial to select the correct modules for installation. 
+       > Android Build Support 
+            >>  Android SDK & NDK Tools
+            >>  OpenJDK
+       > Microsoft Visual Studio 2019 Community Edition
 
 **IMPORTANT NOTES:**
-* `ENSURE TO SELECT THE MODULES FOR ANDROID SUPPORT (SHOWN BELOW), AS AURORA IS INTENDED TO TARGET ANDROID DEVICES.`
-
-* `THIS INCLUDES THE ANDROID SDK AND NDK, AS WELL AS OPENJDK.`
-
+* `ENSURE TO SELECT THE CORRECT MODULES FOR ANDROID SUPPORT (SHOWN ABOVE & BELOW), AS AURORA IS INTENDED TO TARGET ANDROID DEVICES.`   
 * `Installing these will help Unity auto-detect them, making your life much simpler in the long-run.`
 
 ![image](https://user-images.githubusercontent.com/72426318/206293821-cb53be1d-4252-4aeb-8787-d2b57d13d443.png)
 
+![image](https://user-images.githubusercontent.com/72426318/206304325-6ec76275-de0d-4577-bce4-856ad1825246.png)
+
 **NOTE:** _You may wish to install windows build support if you also intend to develop a desktop application._
 
-**>>>> At this point, you should be ready to move to step 2!!**
 
-## Setting up Aurora in Unity
+*      Before moving on to step 2, verify that the download and installation were successful by opening doing the following.
+
+`1       Open the Unity 2019.4.22f1 application.`            
+`2       Go to the "Preferences" menu by selecting the options shown below:`
+
+![image](https://user-images.githubusercontent.com/72426318/206310657-0f9005fe-088f-4dfb-b700-43a7f65a2c96.png)
+
+`3       Select "External Tools" on the left-side menu of "Preferences" and make sure that the highlighted sections are set to use the tools installed with Unity by checking the relevant boxes.`
+
+![image](https://user-images.githubusercontent.com/72426318/206310879-27b8d11b-7175-4057-b510-5a5e98feebc3.png)
+
+
+## **Step 2:** _Setting Up Visual Studio 2019_
+
+
+
+## **Step 3:** _Setting up the Aurora 2022 Unity Project_
 _Assuming that all of the previous instructed were followed, you should now be ready to open Aurora 2022 in Unity 2019.4.22f1 for the first time!_
 
 **Here are the steps to correctly doing so:**
 
  1.     In Unity Hub, select the "Projects" tab on the left, and then "Open" at the top right, as shown below:
-![image](https://user-images.githubusercontent.com/72426318/206300488-a8aad93e-32a6-43cb-8e68-00ed04a43395.png)
+![image](https://user-images.githubusercontent.com/72426318/206302725-b13b07dd-bcef-4d4a-a5d2-50ddbeb12873.png)
+
+*** **It is important that when selecting the Aurora 2022 project, you must choose the UnityProject folder as your top-level directory.** 
+
 ![image](https://user-images.githubusercontent.com/72426318/206301639-48bdd38d-5e83-48f7-8fc3-be666c864d32.png)
+
+_If you fail to correctly select the UnityProject folder, you will undoubtedly receive an error message from Unity._ 
+
+* _Once you have selected the UnityProject folder of Aurora-2022 in Unity Hub, the project should open automatically for the first time._
+* _If it fails to do so, simply select the open button next to the project._
+
+**Now, with all of that done, since you're opening the folder in Unity for the first time, you will have to perform some manual settings changes.**
+
+### Configuring Unity for Android Targets
+
+3.     Once you've successfully opened the project in Unity, we will begin our editor configuration by switching our targeted platform to "Android."
+       To do this, the perform the following steps:
+
+` 3.1  - Select the "build settings" tab from the "file" drop-down menu at the top left of the editor's UI.`
+
+![image](https://user-images.githubusercontent.com/72426318/206305936-202e4d29-8545-4ad2-a611-33a24b910ad5.png)
+
+`3.2  - In this menu, you should see Android as an option under the "Platform" menu; make this selection and then click "Switch Platform."`
+
+![image](https://user-images.githubusercontent.com/72426318/206308322-352dfae3-af68-4e50-9fc0-26b4e325f3a6.png)
+ 
+'3.3.1  - Next, switch to the "Player Settings" menu.
+
+![image](https://user-images.githubusercontent.com/72426318/206309615-b349bb4d-4464-404e-aa5b-fc10cbca06ef.png)
+
+`3.3.2  - Make sure you have the Player Settings selected and that you are working the Android tab. `
+
+![image](https://user-images.githubusercontent.com/72426318/206309912-45e0435e-cc42-4106-b264-80da0555650a.png)
+
+
+## Trouble Shooting for Known Unity Editor Issues
+
+### Known Problem 1
+
+It has been discovered that due to an unknown cause, it possible to receive an error when the build process reaches the Gradle phase of the build. 
+
+> This could potentially be due to a file corruption during installation, or it could be a problem with 
+  the permissions of your computer's file system. 
+
+SOLUTION: 
+To solve this, we found that you need only provide a custom key to Unity's KeyStore manger, which can be generated inside of Unity. 
+
+To generate this custom key, select "Project Settings", and then expand the "Publishing Settings" sub-menu, and click the "Keystore Manager" button.
+
+![image](https://user-images.githubusercontent.com/72426318/206312716-e1acee0d-c46d-42dd-aac5-a41659701117.png)
+
 
 
