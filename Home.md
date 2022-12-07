@@ -14,6 +14,6 @@ _Unsure of how to get started? Check out this tutorial for the steps to setting 
  
 * [Networking Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Networking-Project-Homepage)
 
-* [Validation/Verification Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Validation-and-Verification-Wiki-Homepage)
+* [Validation and Verification MATLAB Explained](https://github.com/mbmartin44/Aurora-2022/wiki/Validation-and-Verification-Wiki-Homepage)
 
 * [Application/UI Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Application-UI-Development-Homepage)
