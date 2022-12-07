@@ -180,7 +180,7 @@ _Congrats!_
 
 
 
-# Trouble Shooting Problems Encountered in Unity 2019.4.22f1
+# Troubleshooting Problems Encountered in Unity 2019.4.22f1
 
 ## Missing Key (Needed by Gradle During Build)
 ### ``Problem Description``
