@@ -7,7 +7,8 @@ _Unsure of how to get started? Check out this tutorial for the steps to setting 
 
 -> -> -> [Aurora Setup Guide & Walkthrough](https://github.com/mbmartin44/Aurora-2022/wiki/Getting-Started-Walkthrough) <- <- <-
 
-
+## Troubleshooting Known Problems
+- > -> -> 
 
 ## Individual Subsystems Information Pages
 * [DSP & Seizure Detection Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/DSP--Seizure-Detection-Homepage)
