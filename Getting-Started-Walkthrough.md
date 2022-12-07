@@ -1,9 +1,9 @@
-# Getting started with Aurora 2022 development
+### Getting started with Aurora 2022 development
 
 _Setting up a proper environment for Unity/Android development can be tricky._
 
-_If you intend to work with our repository, make certain to follow these instructions carefully,_
-_as Unity can produce an endless slew of errors & problems that may not necessarily have an easily found solution._
+* _If you intend to work with our repository, make certain to follow these instructions carefully._
+* _Otherwise, Unity can produce an endless slew of errors & problems that may have no simple solution._
 
 ## Prequisites
 
