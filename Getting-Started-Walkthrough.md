@@ -174,6 +174,12 @@ _If you fail to correctly select the UnityProject folder, you will undoubtedly r
 ![image](https://user-images.githubusercontent.com/72426318/206309912-45e0435e-cc42-4106-b264-80da0555650a.png)
 
 
+_At this point, you should be ready to get started working with Aurora 2022._
+
+_Congrats!_
+
+
+
 # Trouble Shooting Problems Encountered in Unity 2019.4.22f1
 
 ## Missing Key (Needed by Gradle During Build)
@@ -206,6 +212,3 @@ To generate this custom key,
 **This issue should now be resolved. You can now attempt a new build targeting Android.** 
 
 **If the issue is not resolved, you can request support in solving the problem by emailing the author at: mbmartin44@tntech.edu**
-
-
-
