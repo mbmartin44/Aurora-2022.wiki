@@ -1,6 +1,6 @@
 **NOTE:** If you have not gone through the introductory _[Getting Started Walkthrough](https://github.com/mbmartin44/Aurora-2022/wiki/Getting-Started-Walkthrough)_, then please start there!
 
-**It is assumed in this tutorial that you are able to open the Aurora 2022 Unity project and successfully compile it!**
+**It is assumed in this tutorial that you are able to open the Aurora 2022 Unity project and successfully compile it in Unity!**
 
 # Getting Started With Developing in Unity & VS2019
 
