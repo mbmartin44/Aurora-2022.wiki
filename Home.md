@@ -22,10 +22,10 @@ _If a solution to your problem isn't documented on the troubleshooting page, ple
 
 _Information about the individual subsystems (general & usage notes) can be found on the pages below._
 
-* [DSP & Seizure Detection Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/DSP--Seizure-Detection-Homepage)
+* [L1D2 Subsystem Information](https://github.com/mbmartin44/Aurora-2022/wiki/L1D2-Library-Information)
  
-* [Networking Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Networking-Project-Homepage)
+* [Networking Subsystem Information](https://github.com/mbmartin44/Aurora-2022/wiki/Networking-Project-Homepage)
 
 * [Validation and Verification MATLAB Explained](https://github.com/mbmartin44/Aurora-2022/wiki/Validation-and-Verification-Wiki-Homepage)
 
-* [Application/UI Wiki Homepage](https://github.com/mbmartin44/Aurora-2022/wiki/Application-UI-Development-Homepage)
+* [Application/UI Information](https://github.com/mbmartin44/Aurora-2022/wiki/Application-UI-Development-Homepage)
