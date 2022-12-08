@@ -101,13 +101,42 @@ After a substantial amount of investigation, I discovered that Unity provides fa
 * **Unity will use the newly compiled version after a VS build (thanks to the [Post-build Event](https://learn.microsoft.com/en-us/visualstudio/ide/how-to-specify-build-events-csharp?view=vs-2022)).**
 * **You can now refactor code across multiple projects at once and recompile with the single click of a button -> "Rebuild Solution", or with the key-command** _(Ctrl+Shift+B)._
 
+***
+
+### Improving The Situation (Part 3)
+
+* _The last issue that was discovered (quite recently at the time of this writing), was that referencing Unity's dll's (e.g., UnityEngine.dll) directly from the expected installation location can potentially present major difficulties to a first-time Aurora developer in some instances._
+
+* In the same manner that projects can be referenced in Visual Studio, dll's can be directly referenced as well. 
+
+* _In Visual Studio the direct referencing of dll's will look similar to the following:_
+![image](https://user-images.githubusercontent.com/72426318/206550077-5d6f55e6-5a43-4433-b89f-90d72eebc0b7.png)
 
 
+It was discovered when attempting to setup our environment on a new PC that under certain _(currently unidentified)_ circumstances, a wave of errors could be produced.
+
+![image](https://user-images.githubusercontent.com/72426318/206550814-5a51b5d9-b262-41de-894b-29bb2f2e83f7.png)
 
 
+**To solve this problem, I chose to compile the required Unity dll's into a NuGet package which was then stored locally in the subsystems folder, and which would remain consistent across all computers.**
+
+![image](https://user-images.githubusercontent.com/72426318/206552247-79d9f095-cdb1-42d0-98bf-58730c36b141.png)
+
+![image](https://user-images.githubusercontent.com/72426318/206552012-81d97a29-d457-4df9-ad6f-d49eebcf0693.png)
+
+A nice feature of this solution is that, since I added a [NuGet.config File](https://github.com/mbmartin44/Aurora-2022/blob/main/UnityProject/NuGet.Config) to the subsystems folder to specify `..\Aurora-2022-2\UnityProject\Subsystems\UnityPackage` as a [Private NuGet Feed](https://learn.microsoft.com/en-us/nuget/hosting-packages/overview), any packages added to the folder shown below (as written in the NuGet.config file), will automatically appear in Visual Studio's NuGet package manager UI.
+
+![image](https://user-images.githubusercontent.com/72426318/206552772-5dcbf8ec-28f8-491c-a6bf-cea47292b39f.png)
+
+![image](https://user-images.githubusercontent.com/72426318/206552491-8c373fc1-86dd-4c34-a8ca-7d17cbcf1eb6.png)
 
 
+### **NOTE: To Navigate to the NuGet Package Manager of an individual project in VS-2019, please see the image below:**
+![image](https://user-images.githubusercontent.com/72426318/206554029-89030486-5337-471a-a216-14155c99199d.png)
 
+### **Packages can also be installed at a** _solution-wide scope_ **by navigating to the menu shown below:**
+![image](https://user-images.githubusercontent.com/72426318/206554802-617f9158-1134-4545-9655-02172d9282e6.png)
+ 
 
 
 
