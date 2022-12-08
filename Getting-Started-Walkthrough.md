@@ -114,6 +114,14 @@ _To download & install VS2019 individually (not through Unity Hub), perform the 
 
 ![image](https://user-images.githubusercontent.com/72426318/206318625-b9262fd7-d7f8-48c6-b274-8df910f548f9.png)
 
+5. **IMPORTANT**: Currently, our system requires the "**.NET Framework 4.7.2 Targeting Pack**". 
+
+To install this, you should navigate to the "**Individual Components**" tab, scroll down until you find the package, and select it to add it to your current download queue.
+
+_The following may be of use in finding your way there._
+![image](https://user-images.githubusercontent.com/72426318/206556591-0edccb36-1e08-4209-a235-787502fcb2ee.png)
+
+
 _When Visual Studio completes the installation process, you're ready to set up Unity._
 
 ### Configure Unity to use Visual Studio
